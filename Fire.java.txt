@@ -1,0 +1,23 @@
+class Search 
+{
+// searching work to done as task
+class fireSearch{
+public void exactSearch()
+{
+System.out.println("Looking for Santosh");
+System.out.println("if seen anywhere inform on +91 8338338848499");
+}
+
+}
+public static void main(String args[])
+{
+System.out.println("Name : santoshSingh");
+System.out.println("Age: 22");
+System.out.println("complexion: Fair");
+System.out.println("Place of missing: Son Nagar");
+
+System.out.println();
+fireSearch.exactSearch();
+// fireSearch.exactSearch
+}
+}
